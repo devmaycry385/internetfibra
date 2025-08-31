@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraFibra - Internet Rápida e Estável com Wi-Fi Grátis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+        .plan-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .feature-icon {
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1);
+        }
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20assinar%20o%20plano%20UltraFibra" 
+       class="floating-whatsapp bg-green-500 text-white p-4 rounded-full shadow-lg">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <i class="fas fa-bolt text-yellow-300 text-3xl mr-3"></i>
+                    <h1 class="text-2xl font-bold">UltraFibra</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#planos" class="hover:text-yellow-300">Planos</a>
+                    <a href="#beneficios" class="hover:text-yellow-300">Benefícios</a>
+                    <a href="#depoimentos" class="hover:text-yellow-300">Depoimentos</a>
+                    <a href="#faq" class="hover:text-yellow-300">FAQ</a>
+                </nav>
+                <a href="#formulario" class="bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-2 px-6 rounded-full transition duration-300">
+                    Assine Agora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 animate-fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Internet Fibra Óptica <span class="text-yellow-300">UltraRápida</span></h1>
+                <p class="text-xl mb-8">Navegue sem limites com a internet mais estável da região. Wi-Fi grátis e instalação sem custo!</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#formulario" class="bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-3 px-8 rounded-full text-center transition duration-300">
+                        Assine Agora
+                    </a>
+                    <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20assinar%20o%20plano%20UltraFibra" 
+                       class="bg-white hover:bg-gray-100 text-gray-900 font-bold py-3 px-8 rounded-full text-center transition duration-300">
+                        <i class="fab fa-whatsapp mr-2"></i> Chamar no WhatsApp
+                    </a>
+                </div>
+                <div class="mt-8 p-4 bg-white bg-opacity-10 rounded-lg inline-block">
+                    <p class="flex items-center"><i class="fas fa-check-circle text-yellow-300 mr-2"></i> Comece a pagar somente após 30 dias!</p>
+                </div>
+            </div>
+            <div class="md:w-1/2 animate-fade-in" style="animation-delay: 0.3s;">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                     alt="Internet Fibra Óptica" class="rounded-lg shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">Por que escolher a UltraFibra?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Benefício 1 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="feature-icon bg-blue-100 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-tachometer-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Velocidade Garantida</h3>
+                    <p class="text-gray-600 text-center">Navegue na velocidade máxima sem quedas, mesmo nos horários de pico.</p>
+                </div>
+                
+                <!-- Benefício 2 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="feature-icon bg-purple-100 text-purple-600 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-wifi text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Wi-Fi Grátis</h3>
+                    <p class="text-gray-600 text-center">Roteador de alta qualidade incluso no plano, sem custo adicional.</p>
+                </div>
+                
+                <!-- Benefício 3 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="feature-icon bg-green-100 text-green-600 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-headset text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Suporte 24/7</h3>
+                    <p class="text-gray-600 text-center">Atendimento humanizado e técnicos especializados disponíveis a qualquer hora.</p>
+                </div>
+                
+                <!-- Benefício 4 -->
+                <div class="feature-card bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="feature-icon bg-yellow-100 text-yellow-600 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-dollar-sign text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-3">Melhor Custo-Benefício</h3>
+                    <p class="text-gray-600 text-center">Planos a partir de R$89/mês com instalação grátis e sem fidelidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section id="planos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Escolha o plano ideal para você</h2>
+            <p class="text-xl text-center mb-16">Planos com instalação grátis e Wi-Fi incluso</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Plano 200MB -->
+                <div class="plan-card bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">200MB</h3>
+                        <p class="text-gray-600">Ideal para casas pequenas</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <span class="text-4xl font-bold">R$89</span>
+                        <span class="text-gray-600">/mês</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Download até 200Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Upload até 100Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Wi-Fi Grátis</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Instalação Grátis</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Suporte 24/7</li>
+                    </ul>
+                    <a href="#formulario" class="block w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300">
+                        Assinar Plano
+                    </a>
+                </div>
+                
+                <!-- Plano 400MB (Destaque) -->
+                <div class="plan-card bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-400 transform scale-105 hover:scale-110 transition duration-300 relative">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-gray-900 font-bold px-4 py-1 rounded-bl-lg rounded-tr-lg">
+                        MAIS POPULAR
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">400MB</h3>
+                        <p class="text-gray-600">Perfeito para famílias</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <span class="text-4xl font-bold">R$119</span>
+                        <span class="text-gray-600">/mês</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Download até 400Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Upload até 200Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Wi-Fi Grátis Premium</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Instalação Grátis</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Suporte Prioritário</li>
+                    </ul>
+                    <a href="#formulario" class="block w-full gradient-bg hover:opacity-90 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300">
+                        Assinar Plano
+                    </a>
+                </div>
+                
+                <!-- Plano 600MB -->
+                <div class="plan-card bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">600MB</h3>
+                        <p class="text-gray-600">Para quem exige máximo desempenho</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <span class="text-4xl font-bold">R$149</span>
+                        <span class="text-gray-600">/mês</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Download até 600Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Upload até 300Mbps</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Wi-Fi Grátis Premium</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Instalação Grátis</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Suporte VIP 24/7</li>
+                    </ul>
+                    <a href="#formulario" class="block w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300">
+                        Assinar Plano
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparação de Velocidades -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">Compare a velocidade da UltraFibra</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <div class="w-full md:w-1/4 text-center mb-4 md:mb-0">
+                        <div class="h-3 bg-gray-300 rounded-full mb-2">
+                            <div class="h-3 bg-blue-500 rounded-full" style="width: 33%"></div>
+                        </div>
+                        <p class="font-bold">200MB</p>
+                        <p class="text-sm text-gray-600">Baixa um filme em 2 minutos</p>
+                    </div>
+                    <div class="w-full md:w-1/4 text-center mb-4 md:mb-0">
+                        <div class="h-3 bg-gray-300 rounded-full mb-2">
+                            <div class="h-3 bg-purple-500 rounded-full" style="width: 66%"></div>
+                        </div>
+                        <p class="font-bold">400MB</p>
+                        <p class="text-sm text-gray-600">Baixa um filme em 1 minuto</p>
+                    </div>
+                    <div class="w-full md:w-1/4 text-center">
+                        <div class="h-3 bg-gray-300 rounded-full mb-2">
+                            <div class="h-3 bg-yellow-500 rounded-full" style="width: 100%"></div>
+                        </div>
+                        <p class="font-bold">600MB</p>
+                        <p class="text-sm text-gray-600">Baixa um filme em 40 segundos</p>
+                    </div>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <div class="flex justify-between items-center mb-4">
+                        <p class="font-bold">Concorrente padrão (50MB)</p>
+                        <p class="text-gray-600">Baixa um filme em 8 minutos</p>
+                    </div>
+                    <div class="h-3 bg-gray-300 rounded-full">
+                        <div class="h-3 bg-red-500 rounded-full" style="width: 8%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">O que nossos clientes dizem</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Carlos Silva</h4>
+                            <p class="text-gray-600 text-sm">São Paulo - SP</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"Finalmente uma internet que não cai! Desde que contratei a UltraFibra, posso trabalhar em casa sem preocupações. O suporte também é excelente!"</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Ana Oliveira</h4>
+                            <p class="text-gray-600 text-sm">Rio de Janeiro - RJ</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"A instalação foi rápida e o técnico muito educado. A velocidade é exatamente a contratada, mesmo com vários dispositivos conectados. Recomendo!"</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Roberto Santos</h4>
+                            <p class="text-gray-600 text-sm">Belo Horizonte - MG</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"Melhor custo-benefício que já vi. Pago menos do que pagava antes e tenho uma internet muito superior. O Wi-Fi grátis foi uma ótima surpresa também."</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section id="formulario" class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white bg-opacity-10 rounded-xl p-8 backdrop-blur-sm">
+                <h2 class="text-3xl font-bold text-center mb-2">Pronto para uma internet melhor?</h2>
+                <p class="text-xl text-center mb-8">Preencha o formulário e nossa equipe entrará em contato em até 24h</p>
+                
+                <form id="leadForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="nome" class="block mb-2 font-medium">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required 
+                               class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-yellow-300">
+                    </div>
+                    <div>
+                        <label for="telefone" class="block mb-2 font-medium">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" required 
+                               class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-yellow-300">
+                    </div>
+                    <div>
+                        <label for="email" class="block mb-2 font-medium">E-mail (opcional)</label>
+                        <input type="email" id="email" name="email" 
+                               class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-yellow-300">
+                    </div>
+                    <div>
+                        <label for="plano" class="block mb-2 font-medium">Plano de Interesse</label>
+                        <select id="plano" name="plano" 
+                                class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-yellow-300">
+                            <option value="200MB">200MB - R$89/mês</option>
+                            <option value="400MB" selected>400MB - R$119/mês</option>
+                            <option value="600MB">600MB - R$149/mês</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <button type="submit" 
+                                class="w-full bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                            Solicitar Instalação
+                        </button>
+                    </div>
+                    <div class="md:col-span-2 text-center text-sm opacity-80">
+                        <p>Promoção por tempo limitado: 30 dias grátis para testar!</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-bold text-center mb-16">Perguntas Frequentes</h2>
+            
+            <div class="space-y-4">
+                <!-- Pergunta 1 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full flex justify-between items-center p-4 bg-gray-50 hover:bg-gray-100 transition duration-300">
+                        <span class="font-medium text-left">Em quanto tempo é feita a instalação?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p>O prazo médio para instalação é de 2 a 5 dias úteis após a contratação. Em algumas regiões com cobertura imediata, podemos instalar no mesmo dia!</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full flex justify-between items-center p-4 bg-gray-50 hover:bg-gray-100 transition duration-300">
+                        <span class="font-medium text-left">Tem fidelidade no contrato?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p>Não! Todos nossos planos são sem fidelidade. Você pode cancelar quando quiser sem multa.</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full flex justify-between items-center p-4 bg-gray-50 hover:bg-gray-100 transition duration-300">
+                        <span class="font-medium text-left">O roteador Wi-Fi tem custo adicional?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p>Não! Todos nossos planos incluem um roteador Wi-Fi de alta qualidade sem custo adicional. Para os planos de 400MB e 600MB, incluímos um roteador Wi-Fi premium com maior alcance.</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full flex justify-between items-center p-4 bg-gray-50 hover:bg-gray-100 transition duration-300">
+                        <span class="font-medium text-left">Como funciona os 30 dias grátis?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p>Você contrata o plano, usufrui da internet por 30 dias e só começa a pagar após esse período. Se não gostar, pode cancelar sem custo algum.</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 5 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full flex justify-between items-center p-4 bg-gray-50 hover:bg-gray-100 transition duration-300">
+                        <span class="font-medium text-left">Qual a área de cobertura?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p>Atendemos em todas as capitais e em mais de 200 cidades do interior. Preencha o formulário acima que verificamos imediatamente se sua região está coberta.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-bolt text-yellow-300 text-2xl mr-3"></i>
+                        <h3 class="text-xl font-bold">UltraFibra</h3>
+                    </div>
+                    <p class="text-gray-400">A internet mais rápida e estável da sua região. Wi-Fi grátis e instalação sem custo.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-3 text-gray-400"></i> (11) 4002-8922</li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3 text-gray-400"></i> contato@ultrafibra.com.br</li>
+                        <li class="flex items-center"><i class="fab fa-whatsapp mr-3 text-gray-400"></i> (11) 99999-9999</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Endereço</h4>
+                    <p class="text-gray-400 flex items-start">
+                        <i class="fas fa-map-marker-alt mr-3 mt-1 text-gray-400"></i>
+                        Av. Paulista, 1000<br>
+                        7º andar - Bela Vista<br>
+                        São Paulo - SP<br>
+                        CEP: 01310-100
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#planos" class="text-gray-400 hover:text-yellow-300 transition duration-300">Planos</a></li>
+                        <li><a href="#beneficios" class="text-gray-400 hover:text-yellow-300 transition duration-300">Benefícios</a></li>
+                        <li><a href="#depoimentos" class="text-gray-400 hover:text-yellow-300 transition duration-300">Depoimentos</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-yellow-300 transition duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-300 transition duration-300">Área do Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2023 UltraFibra. Todos os direitos reservados.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle answer visibility
+                answer.classList.toggle('hidden');
+                
+                // Rotate icon
+                if (answer.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+                
+                // Close other open FAQs
+                document.querySelectorAll('.faq-question').forEach(otherButton => {
+                    if (otherButton !== button) {
+                        otherButton.nextElementSibling.classList.add('hidden');
+                        otherButton.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+        
+        // Form submission to WhatsApp
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const telefone = document.getElementById('telefone').value;
+            const email = document.getElementById('email').value || 'Não informado';
+            const plano = document.getElementById('plano').value;
+            
+            const message = `Olá, gostaria de contratar o plano UltraFibra!\n\n` +
+                            `Nome: ${nome}\n` +
+                            `Telefone: ${telefone}\n` +
+                            `E-mail: ${email}\n` +
+                            `Plano de interesse: ${plano}\n\n` +
+                            `Por favor, entre em contato para finalizar minha assinatura!`;
+            
+            const whatsappUrl = `https://wa.me/5511999999999?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        });
+        
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=gabrielgmc/internet-fibra-optica" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
+</html>
